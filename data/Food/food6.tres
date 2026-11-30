@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ConsequenceData" format=3 uid="uid://cugn1r7luq1s4"]
+
+[ext_resource type="Script" uid="uid://qtpqit55yagf" path="res://scripts/consequence_data.gd" id="1_4825c"]
+
+[resource]
+script = ExtResource("1_4825c")
+Consequence = "You chose Juvenile Mole Crab"
+BodyText = "The result of this choice..."
+Go_On = "res://data/NestMat/nest_mats.tres"
+Score = 1
+metadata/_custom_type_script = "uid://qtpqit55yagf"

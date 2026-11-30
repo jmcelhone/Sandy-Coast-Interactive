@@ -4,8 +4,7 @@
 
 [resource]
 script = ExtResource("1_t6d51")
-Consequence = "You chose Trash"
+Consequence = "You chose Bull Kelp"
 BodyText = "The result of this choice..."
 Go_On = "res://data/NestMat/nest_mats.tres"
-DecisionScene = "res://scenes/bird_scenes/Decision/decision_scene.tscn"
 metadata/_custom_type_script = "uid://qtpqit55yagf"

@@ -5,10 +5,6 @@
 [resource]
 script = ExtResource("1_u14dq")
 question = "Choose Nesting Site"
-option1 = "1nest"
-option2 = "2nest"
-option3 = "3nest"
-path1 = "res://data/NestLoc/nestcon1.tres"
-path2 = "res://data/NestLoc/nestcon2.tres"
-path3 = "res://data/NestLoc/nestcon3.tres"
+options = Array[String](["nest1", "nest2", "nest3", "nest4", "nest5"])
+paths = Array[String](["res://data/NestLoc/nestcon1.tres", "res://data/NestLoc/nestcon2.tres", "res://data/NestLoc/nestcon3.tres", "res://data/NestLoc/nestcon4.tres", "res://data/NestLoc/nestcon5.tres"])
 metadata/_custom_type_script = "uid://c2gr04u3higra"

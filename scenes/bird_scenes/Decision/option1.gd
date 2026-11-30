@@ -5,5 +5,5 @@ func _ready() -> void:
 
 # no go on var needed here
 func _on_pressed() -> void:
-	SceneManager.result_con = get_parent().consequence_1
+	SceneManager.result_con = get_parent().consequences[0]
 	SceneManager.change_scene("res://scenes/bird_scenes/Consequence/consequence.tscn")

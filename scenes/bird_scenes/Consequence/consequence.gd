@@ -23,3 +23,11 @@ func _ready() -> void:
 		SceneManager.score = 0
 	else:
 		decision = load(consequence_data.Go_On)
+
+
+func _on_timer_timeout() -> void:
+	if EndTruth:
+		SceneManager.change_scene("res://scenes/bird_scenes/EndScene/end_scene.tscn")
+	else:
+		SceneManager.selected_decision = decision
+		SceneManager.change_scene("res://scenes/bird_scenes/Decision/decision_scene.tscn")

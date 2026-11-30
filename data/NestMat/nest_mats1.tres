@@ -4,9 +4,8 @@
 
 [resource]
 script = ExtResource("1_78tap")
-Consequence = "You chose nest material option 1"
+Consequence = "You chose Colorful Fast Food Bags"
 BodyText = "(Template text)"
 Go_On = "res://data/End/greatend.tres"
 End = true
-Score = 1
 metadata/_custom_type_script = "uid://qtpqit55yagf"

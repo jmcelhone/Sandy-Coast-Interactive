@@ -4,8 +4,9 @@
 
 [resource]
 script = ExtResource("1_smv56")
-Consequence = "You chose nest material option 3"
+Consequence = "You chose Small Bones"
 BodyText = "(Template text)"
 Go_On = "res://data/End/greatend.tres"
 End = true
+Score = 1
 metadata/_custom_type_script = "uid://qtpqit55yagf"

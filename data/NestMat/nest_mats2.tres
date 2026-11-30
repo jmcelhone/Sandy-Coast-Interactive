@@ -4,7 +4,7 @@
 
 [resource]
 script = ExtResource("1_gaii0")
-Consequence = "You chose nest material option 2"
+Consequence = "You chose Shiny Toy Jewels"
 BodyText = "(Template text)"
 Go_On = "res://data/End/greatend.tres"
 End = true

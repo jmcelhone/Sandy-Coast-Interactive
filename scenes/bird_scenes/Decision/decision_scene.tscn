@@ -51,6 +51,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Option1" type="Button" parent="." unique_id=925804767]
+visible = false
 offset_left = 192.0
 offset_top = 379.0
 offset_right = 274.86945
@@ -59,6 +60,7 @@ text = "option 1"
 script = ExtResource("2_wgrcj")
 
 [node name="Option2" type="Button" parent="." unique_id=1998717573]
+visible = false
 offset_left = 415.0
 offset_top = 379.0
 offset_right = 497.86945
@@ -67,6 +69,7 @@ text = "option 2"
 script = ExtResource("3_lnydl")
 
 [node name="Option3" type="Button" parent="." unique_id=1010234752]
+visible = false
 offset_left = 704.0
 offset_top = 380.0
 offset_right = 786.86945

@@ -4,8 +4,7 @@
 
 [resource]
 script = ExtResource("1_kpsob")
-Consequence = "You chose Snail"
+Consequence = "You chose Sea Lettuce"
 BodyText = "The result of this choice..."
 Go_On = "res://data/NestMat/nest_mats.tres"
-Score = 1
 metadata/_custom_type_script = "uid://qtpqit55yagf"
