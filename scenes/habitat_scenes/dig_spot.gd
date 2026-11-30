@@ -1,6 +1,6 @@
 extends Node2D
 
-@export var dig_threshold: float = 5000.0
+@export var dig_threshold: float = 2000.0
 @export var animal_texture: Texture2D
 
 @onready var animal_sprite: Sprite2D = $AnimalSprite
@@ -20,22 +20,32 @@ func _ready():
 	animal_sprite.texture = animal_texture
 	bubble_spot.play("default")
 
+func _is_within_bounds(pos: Vector2) -> bool:
+	var tex_size = bubble_spot.sprite_frames.get_frame_texture(bubble_spot.animation, bubble_spot.frame).get_size()
+	var half_size = (tex_size * bubble_spot.scale) / 2.0
+	var center = bubble_spot.global_position
+	return pos.x > center.x - half_size.x and pos.x < center.x + half_size.x \
+		and pos.y > center.y - half_size.y and pos.y < center.y + half_size.y
+
 func _input(event):
 	if revealed:
 		bubble_spot.modulate.a = .0
 		animal_sprite.modulate.a = 1.0
 		bubble_spot.stop()
 		return
+
 	if event is InputEventScreenTouch or event is InputEventMouseButton:
+		if not _is_within_bounds(event.position):
+			return
 		is_dragging = event.pressed
 		last_pos = event.position
-		if randi() % 2 == 0:
-			dirt1.play()
-		else:
-			dirt2.play()
-		dirt1.play()
-		
+
 	elif (event is InputEventScreenDrag or event is InputEventMouseMotion) and is_dragging:
+		if not _is_within_bounds(event.position):
+			return
+		if not (dirt1.playing or dirt2.playing):
+			if randi() % 2 == 0: dirt1.play()
+			else: dirt2.play()
 		dig_progress += event.position.distance_to(last_pos)
 		last_pos = event.position
 		var percent = clamp(dig_progress / dig_threshold, 0.0, 1.0)

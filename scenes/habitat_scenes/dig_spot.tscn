@@ -24,6 +24,9 @@ data = PackedByteArray("cW9hZgAAZeMBALuAFAAIGAAAAAAAAAAAAAAAAOAAQAA/iA0QQ0Wk2iJR
 format = 3
 mix_rate = 48000
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_u6spt"]
+size = Vector2(80, 80)
+
 [node name="DigSpot" type="Node2D" unique_id=1374773465]
 script = ExtResource("1_f21mv")
 animal_texture = ExtResource("2_f21mv")
@@ -69,3 +72,10 @@ volume_db = -6.0
 stream = ExtResource("7_isv6e")
 volume_db = -4.0
 pitch_scale = 0.9
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1023302158]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1460889289]
+shape = SubResource("RectangleShape2D_u6spt")
+
+[connection signal="input_event" from="Area2D" to="." method="_on_area_2d_input_event"]
