@@ -1,0 +1,68 @@
+[gd_scene format=3 uid="uid://oqnuafe4rpcf"]
+
+[ext_resource type="Script" uid="uid://dje8ikrb03ych" path="res://scenes/habitat_scenes/info_window.gd" id="1_bjmtx"]
+[ext_resource type="Texture2D" uid="uid://bsagnui7sk70k" path="res://assets/habitat/Pacific-Razor-Clam-1536x1020.jpg" id="2_r4g8n"]
+
+[node name="InfoWindow" type="Control" unique_id=825460711]
+visible = false
+z_index = 100
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_bjmtx")
+
+[node name="Panel" type="Panel" parent="." unique_id=965986251]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 268.0
+offset_top = 100.0
+offset_right = 660.0
+offset_bottom = 428.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="AnimalImage" type="TextureRect" parent="Panel" unique_id=1838254933]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -250.0
+offset_top = -166.0
+offset_right = 250.0
+offset_bottom = 166.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_r4g8n")
+stretch_mode = 3
+metadata/_edit_lock_ = true
+
+[node name="AnimalName" type="Label" parent="Panel" unique_id=821395885]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+text = "Razor Clam"
+metadata/_edit_lock_ = true
+
+[node name="AnimalBlurb" type="Label" parent="Panel" unique_id=945462773]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -128.0
+offset_top = -23.0
+offset_right = 128.0
+grow_horizontal = 2
+grow_vertical = 0
+text = "Digs quickly with a muscular foot"
+metadata/_edit_lock_ = true
+
+[connection signal="gui_input" from="Panel" to="." method="_on_panel_gui_input"]
