@@ -17,10 +17,21 @@ func _ready() -> void:
 			# Once a nest is chosen, only load that image so it fills the whole background
 			if GameState.nest_index >= 0 and n != GameState.nest_index:
 				continue
+			var area := Area2D.new()
+			area.name = f.trim_suffix(".import").get_basename()
 			var s := Sprite2D.new() # Creates a sprite for each image in the file
-			s.name = f.trim_suffix(".import").get_basename()
+			#s.name = f.trim_suffix(".import").get_basename()
 			s.texture = load(dir + f.trim_suffix(".import"))
-			add_child(s)
+			area.add_child(s)
+			var collision := CollisionShape2D.new()
+			var shape := RectangleShape2D.new()
+			collision.shape = shape
+			area.add_child(collision)
+			if GameState.nest_index < 0:
+				area.input_event.connect(_on_location_clicked.bind(n))
+				area.mouse_entered.connect(_on_location_hover.bind(area))
+				area.mouse_exited.connect(_on_location_exit.bind(area))
+			add_child(area)
 	get_viewport().size_changed.connect(_layout)
 	_layout()
 
@@ -31,11 +42,33 @@ func _layout() -> void:
 	var slot: float = rect.size.x / float(get_child_count())
 	var i := 0
 	for child in get_children():
-		if child is Sprite2D:
-			child.centered = false
-			child.offset = Vector2.ZERO
-			var tex: Vector2 = child.texture.get_size() # divides the view by the number of children pulled from the previous function
+		if child is Area2D:
+			var sprite := child.get_child(0) as Sprite2D
+			var collision := child.get_child(1) as CollisionShape2D
+			var tex: Vector2 = sprite.texture.get_size() # divides the view by the number of children pulled from the previous function
+			sprite.centered = false
+			sprite.offset = Vector2.ZERO
 			# Image is stretched to fit the vertical and column width. Image cropping might be needed in order to create a more polished design.
-			child.scale = Vector2(slot / tex.x, rect.size.y / tex.y)
+			sprite.scale = Vector2(slot / tex.x, rect.size.y / tex.y)
 			child.position = rect.position + Vector2(slot * i, 0)
+			
+			var shape := collision.shape as RectangleShape2D
+			shape.size = Vector2(slot, rect.size.y)
+			collision.position = Vector2(slot / 2.0, rect.size.y / 2.0)
+			
 			i += 1
+			
+func _on_location_clicked(viewport, event, shape_idx, index: int) -> void:
+	if event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_LEFT:
+		GameState.nest_index = index
+		SceneManager.result_con = get_parent().consequences[index]
+		SceneManager.change_scene("res://scenes/bird_scenes/Consequence/consequence.tscn")
+		print("Nest location", index)
+		GameState.nest_index = index
+		print(GameState.nest_index)
+		
+func _on_location_hover(area: Area2D) -> void:
+	area.get_child(0).modulate = Color(1.3, 1.3, 1.3)
+
+func _on_location_exit(area: Area2D) -> void:
+	area.get_child(0).modulate = Color.WHITE

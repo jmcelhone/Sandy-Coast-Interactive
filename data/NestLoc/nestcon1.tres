@@ -4,8 +4,7 @@
 
 [resource]
 script = ExtResource("1_bd6ca")
-Consequence = "You chose nest option 1"
+Consequence = "You chose Grassy Beach"
 BodyText = "The result of this choice..."
 Go_On = "res://data/Food/food.tres"
-Score = 1
 metadata/_custom_type_script = "uid://qtpqit55yagf"

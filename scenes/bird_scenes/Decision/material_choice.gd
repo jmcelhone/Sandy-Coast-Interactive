@@ -23,10 +23,23 @@ func populate() -> void:
 	var cell := area / Vector2(cols, rows)
 
 	for i in paths.size():
+		var area_2d := Area2D.new()
 		var sprite := Sprite2D.new()
+		var collision := CollisionShape2D.new()
+		var shape := RectangleShape2D.new()
+		
 		sprite.texture = load(paths[i])
-		sprite.position = margin + (Vector2(i % cols, i / cols) + Vector2(0.5, 0.5)) * cell
-		add_child(sprite)
+		sprite.position = Vector2.ZERO
+		shape.size = cell
+		collision.shape = shape
+		
+		area_2d.position = margin + (Vector2(i % cols, i / cols) + Vector2(0.5, 0.5)) * cell
+		area_2d.add_child(sprite)
+		area_2d.add_child(collision)
+		add_child(area_2d)
+		area_2d.mouse_entered.connect(_on_location_hover.bind(area_2d))
+		area_2d.mouse_exited.connect(_on_location_exit.bind(area_2d))
+		area_2d.input_event.connect(_on_image_clicked.bind(i))
 
 # Returns image paths from this folder and all subfolders, in sorted order.
 func _find_images(folder: String) -> Array[String]:
@@ -43,3 +56,15 @@ func _find_images(folder: String) -> Array[String]:
 	for sub in subs:
 		paths.append_array(_find_images(folder.path_join(sub)))
 	return paths
+	
+func _on_image_clicked(viewport, event, shape_idx, index):
+	if event is InputEventMouseButton:
+		if event.pressed and event.button_index == MOUSE_BUTTON_LEFT:
+				SceneManager.result_con = get_parent().consequences[index]
+				SceneManager.change_scene("res://scenes/bird_scenes/Consequence/consequence.tscn")
+
+func _on_location_hover(area: Area2D) -> void:
+	area.get_child(0).modulate = Color(1.3, 1.3, 1.3)
+
+func _on_location_exit(area: Area2D) -> void:
+	area.get_child(0).modulate = Color.WHITE
