@@ -2,7 +2,7 @@ extends Control
 
 @onready var animal_image: TextureRect = $Panel/AnimalImage
 @onready var animal_name: Label = $Panel/AnimalName
-@onready var animal_blurb: Label = $Panel/AnimalBlurb
+@onready var animal_blurb: RichTextLabel = $Panel/AnimalBlurb
 
 func _ready() -> void:
 	visible = false

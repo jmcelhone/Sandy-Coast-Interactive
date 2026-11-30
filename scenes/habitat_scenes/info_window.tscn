@@ -3,6 +3,16 @@
 [ext_resource type="Script" uid="uid://dje8ikrb03ych" path="res://scenes/habitat_scenes/info_window.gd" id="1_bjmtx"]
 [ext_resource type="Texture2D" uid="uid://bsagnui7sk70k" path="res://assets/habitat/Pacific-Razor-Clam-1536x1020.jpg" id="2_r4g8n"]
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_b0pn3"]
+bg_color = Color(0.03971978, 0.13723005, 0.16010098, 0.84313726)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.0057575447, 0.38074648, 0.464544, 1)
+shadow_size = 20
+shadow_offset = Vector2(10, 10)
+
 [node name="InfoWindow" type="Control" unique_id=825460711]
 visible = false
 z_index = 100
@@ -19,12 +29,13 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = 268.0
-offset_top = 100.0
-offset_right = 660.0
-offset_bottom = 428.0
+offset_left = 229.7561
+offset_top = 52.0
+offset_right = 717.36584
+offset_bottom = 460.0
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_b0pn3")
 
 [node name="AnimalImage" type="TextureRect" parent="Panel" unique_id=1838254933]
 layout_mode = 1
@@ -34,9 +45,9 @@ anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
 offset_left = -250.0
-offset_top = -166.0
+offset_top = -196.0
 offset_right = 250.0
-offset_bottom = 166.0
+offset_bottom = 136.0
 grow_horizontal = 2
 grow_vertical = 2
 texture = ExtResource("2_r4g8n")
@@ -47,10 +58,11 @@ metadata/_edit_lock_ = true
 layout_mode = 0
 offset_right = 40.0
 offset_bottom = 23.0
+theme_override_font_sizes/font_size = 32
 text = "Razor Clam"
 metadata/_edit_lock_ = true
 
-[node name="AnimalBlurb" type="Label" parent="Panel" unique_id=945462773]
+[node name="AnimalBlurb" type="RichTextLabel" parent="Panel" unique_id=866062235]
 layout_mode = 1
 anchors_preset = 7
 anchor_left = 0.5
@@ -58,10 +70,12 @@ anchor_top = 1.0
 anchor_right = 0.5
 anchor_bottom = 1.0
 offset_left = -128.0
-offset_top = -23.0
-offset_right = 128.0
+offset_top = -108.0
+offset_right = 146.43903
+offset_bottom = -8.0
 grow_horizontal = 2
 grow_vertical = 0
+bbcode_enabled = true
 text = "Digs quickly with a muscular foot"
 metadata/_edit_lock_ = true
 

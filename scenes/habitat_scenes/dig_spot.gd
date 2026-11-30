@@ -5,6 +5,7 @@ extends Node2D
 @export var animal_image: Texture2D
 @export var animal_name: String
 @export var animal_blurb: String
+@export var animal_texture_scale: float
 
 @onready var animal_sprite: Sprite2D = $AnimalSprite
 @onready var bubble_spot: AnimatedSprite2D = $SandFade/BubbleSpot
@@ -22,6 +23,7 @@ var revealed: bool = false
 func _ready() -> void:
 	animal_sprite.modulate.a = 0.0
 	animal_sprite.texture = animal_texture
+	animal_sprite.scale = Vector2(animal_texture_scale, animal_texture_scale)
 	bubble_spot.play("default")
 
 func _is_within_bounds(pos: Vector2) -> bool:
@@ -60,3 +62,4 @@ func _input(event: InputEvent) -> void:
 			got_animal.play()
 			revealed = true
 			info_window.show_info(animal_image, animal_name, animal_blurb)
+			HabitatGlobals.add_animal_found()
