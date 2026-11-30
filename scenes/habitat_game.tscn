@@ -17,6 +17,7 @@
 [ext_resource type="Texture2D" uid="uid://bidyl2on0jj22" path="res://assets/habitat/aquarium_pale_beachhopper.jpg" id="13_8tq8q"]
 [ext_resource type="Texture2D" uid="uid://duusnqt332nbg" path="res://assets/frames/molecrab_0.png" id="14_l8v5h"]
 [ext_resource type="Texture2D" uid="uid://l00w3m2pehdl" path="res://assets/habitat/aqu_molecrab_close.jpg" id="15_b0pn3"]
+[ext_resource type="Script" uid="uid://corwsrxbq2mkv" path="res://scripts/habitat/animal_tracker.gd" id="18_p7v0o"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_u6spt"]
 animations = [{
@@ -100,7 +101,7 @@ animal_texture = ExtResource("12_efugl")
 animal_image = ExtResource("13_8tq8q")
 animal_name = "Beach Hopper"
 animal_blurb = "Amphipod crustaceans that live in the sand"
-animal_texture_scale = 0.075
+animal_texture_scale = 0.1
 
 [node name="MoleCrabDigSpot" parent="." unique_id=2064554832 instance=ExtResource("3_k2qj2")]
 position = Vector2(832, 336)
@@ -125,4 +126,5 @@ offset_right = 199.0
 offset_bottom = 40.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_colors/font_shadow_color = Color(0.8, 0.8784314, 1, 1)
-text = "0/10 Animals Observed"
+text = "0/10 Animals Found"
+script = ExtResource("18_p7v0o")

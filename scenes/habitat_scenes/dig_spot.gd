@@ -62,3 +62,4 @@ func _input(event: InputEvent) -> void:
 			got_animal.play()
 			revealed = true
 			info_window.show_info(animal_image, animal_name, animal_blurb)
+			HabitatGlobals.add_animal_found()
