@@ -94,13 +94,14 @@ script = ExtResource("1_67uo6")
 
 [node name="RazorClamDigSpot" parent="." unique_id=1374773465 instance=ExtResource("3_k2qj2")]
 position = Vector2(696, 432)
+animal_blurb = "[i]If you can't see it, how do you know it's there?[/i] [br] [b]Digs quickly with a muscular foot[/b]"
 
 [node name="BeachHopperDigSpot" parent="." unique_id=123614488 instance=ExtResource("3_k2qj2")]
 position = Vector2(584, 288)
 animal_texture = ExtResource("12_efugl")
 animal_image = ExtResource("13_8tq8q")
 animal_name = "Beach Hopper"
-animal_blurb = "Amphipod crustaceans that live in the sand"
+animal_blurb = "[i] “Are you looking carefully—or just looking quickly?”[/i][br] [b]Amphipod crustaceans that live in the sand[/b]"
 animal_texture_scale = 0.1
 
 [node name="MoleCrabDigSpot" parent="." unique_id=2064554832 instance=ExtResource("3_k2qj2")]
@@ -108,7 +109,7 @@ position = Vector2(832, 336)
 animal_texture = ExtResource("14_l8v5h")
 animal_image = ExtResource("15_b0pn3")
 animal_name = "Mole Crab"
-animal_blurb = "Back into the sand as each wave recedes. Filter-feeds with feathery antennae."
+animal_blurb = "[i]What if the waves were bringing dinner right to your door?[/i] [br] [b]Filter-feeds with feathery antennae.[/b]"
 animal_texture_scale = 0.1
 
 [node name="OceanSFX" type="AudioStreamPlayer" parent="." unique_id=652478241]
