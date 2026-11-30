@@ -19,6 +19,7 @@ config/icon="res://icon.svg"
 
 SceneManager="*uid://otugn8w0nphp"
 GameState="*uid://bnporuqmugep"
+HabitatGlobals="*uid://c0sl7jpex2sck"
 
 [debug]
 

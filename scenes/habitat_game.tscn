@@ -118,3 +118,11 @@ autoplay = true
 [node name="InfoWindow" parent="." unique_id=825460711 groups=["info_window"] instance=ExtResource("13_00tsr")]
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=2139368091]
+
+[node name="AnimalTracker" type="Label" parent="." unique_id=441627230]
+offset_left = 7.0
+offset_right = 199.0
+offset_bottom = 40.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_shadow_color = Color(0.8, 0.8784314, 1, 1)
+text = "0/10 Animals Observed"

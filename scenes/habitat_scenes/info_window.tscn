@@ -3,8 +3,17 @@
 [ext_resource type="Script" uid="uid://dje8ikrb03ych" path="res://scenes/habitat_scenes/info_window.gd" id="1_bjmtx"]
 [ext_resource type="Texture2D" uid="uid://bsagnui7sk70k" path="res://assets/habitat/Pacific-Razor-Clam-1536x1020.jpg" id="2_r4g8n"]
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_b0pn3"]
+bg_color = Color(0.03971978, 0.13723005, 0.16010098, 0.84313726)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.0057575447, 0.38074648, 0.464544, 1)
+shadow_size = 20
+shadow_offset = Vector2(10, 10)
+
 [node name="InfoWindow" type="Control" unique_id=825460711]
-visible = false
 z_index = 100
 layout_mode = 3
 anchors_preset = 0
@@ -25,6 +34,7 @@ offset_right = 717.36584
 offset_bottom = 460.0
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_b0pn3")
 
 [node name="AnimalImage" type="TextureRect" parent="Panel" unique_id=1838254933]
 layout_mode = 1
