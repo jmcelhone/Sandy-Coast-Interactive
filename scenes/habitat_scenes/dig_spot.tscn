@@ -5,7 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://cik56tshea7bq" path="res://assets/habitat/animal.png" id="2_f21mv"]
 [ext_resource type="Texture2D" uid="uid://03haryr3cdql" path="res://assets/bubble_frames/gradient.png" id="3_f7nnb"]
 [ext_resource type="Texture2D" uid="uid://bsagnui7sk70k" path="res://assets/habitat/Pacific-Razor-Clam-1536x1020.jpg" id="3_mikn4"]
-[ext_resource type="Texture2D" uid="uid://dqrqnuyb52415" path="res://assets/bubble_frames/000.png" id="5_cu8v3"]
+[ext_resource type="Texture2D" uid="uid://dqrqnuyb52415" path="res://assets/frames/temp_bubble_frames/000.png" id="5_cu8v3"]
 [ext_resource type="AudioStream" uid="uid://c267vk2qocqww" path="res://assets/habitat/footstep dirt 15.wav" id="5_f7nnb"]
 [ext_resource type="AudioStream" uid="uid://g8spxjkdq1w8" path="res://assets/bubble_frames/get.wav" id="7_isv6e"]
 
@@ -34,6 +34,7 @@ animal_texture = ExtResource("2_f21mv")
 animal_image = ExtResource("3_mikn4")
 animal_name = "Razor Clam"
 animal_blurb = "Digs quickly with a muscular foot"
+animal_texture_scale = 1.0
 
 [node name="AnimalSprite" type="Sprite2D" parent="." unique_id=959861010]
 

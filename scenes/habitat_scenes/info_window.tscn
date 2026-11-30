@@ -19,10 +19,10 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = 268.0
-offset_top = 100.0
-offset_right = 660.0
-offset_bottom = 428.0
+offset_left = 229.7561
+offset_top = 52.0
+offset_right = 717.36584
+offset_bottom = 460.0
 grow_horizontal = 2
 grow_vertical = 2
 
@@ -63,6 +63,7 @@ offset_right = 128.0
 grow_horizontal = 2
 grow_vertical = 0
 text = "Digs quickly with a muscular foot"
+autowrap_mode = 3
 metadata/_edit_lock_ = true
 
 [connection signal="gui_input" from="Panel" to="." method="_on_panel_gui_input"]
