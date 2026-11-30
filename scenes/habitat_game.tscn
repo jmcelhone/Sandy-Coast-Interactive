@@ -12,6 +12,7 @@
 [ext_resource type="Texture2D" uid="uid://2ci07yebps5q" path="res://assets/tide_animation/tide006.png" id="7_b0pn3"]
 [ext_resource type="Texture2D" uid="uid://dv2fqsh0pjfwy" path="res://assets/tide_animation/tide007.png" id="8_p7v0o"]
 [ext_resource type="Texture2D" uid="uid://2wugtara17yd" path="res://assets/tide_animation/tide008.png" id="9_ahwr8"]
+[ext_resource type="PackedScene" uid="uid://oqnuafe4rpcf" path="res://scenes/habitat_scenes/info_window.tscn" id="13_00tsr"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_u6spt"]
 animations = [{
@@ -76,7 +77,7 @@ position = Vector2(479.99997, 272)
 scale = Vector2(0.68571424, 0.60444444)
 sprite_frames = SubResource("SpriteFrames_u6spt")
 autoplay = "default"
-frame_progress = 0.8515702
+frame_progress = 0.7898371
 
 [node name="BackButton" type="Button" parent="." unique_id=1485037038]
 offset_left = 880.0
@@ -93,3 +94,5 @@ position = Vector2(712, 352)
 stream = ExtResource("4_tl7uc")
 volume_db = -8.0
 autoplay = true
+
+[node name="InfoWindow" parent="." unique_id=825460711 groups=["info_window"] instance=ExtResource("13_00tsr")]
