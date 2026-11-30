@@ -1,22 +1,29 @@
 [gd_scene format=3 uid="uid://5r3mmytnrerd"]
 
 [ext_resource type="Script" uid="uid://bvshx4cadmatt" path="res://scripts/UI/back_button.gd" id="1_67uo6"]
+[ext_resource type="Texture2D" uid="uid://cxgasdp88cd1a" path="res://assets/tide_animation/tide000.png" id="1_k2qj2"]
+[ext_resource type="PackedScene" uid="uid://k38i0e5xpfxs" path="res://scenes/habitat_scenes/dig_spot.tscn" id="3_k2qj2"]
+[ext_resource type="AudioStream" uid="uid://cs8svdotaqk1n" path="res://assets/habitat/beach - very close, waves & foam.wav" id="4_tl7uc"]
 
 [node name="HabitatGame" type="Node2D" unique_id=287742971]
 
-[node name="TitleLabel" type="Label" parent="." unique_id=259465785]
-offset_left = 384.0
-offset_top = 192.0
-offset_right = 576.0
-offset_bottom = 320.0
-text = "Habitat Game"
-horizontal_alignment = 1
-vertical_alignment = 1
+[node name="Background" type="Sprite2D" parent="." unique_id=1032733605]
+position = Vector2(479.99997, 272)
+scale = Vector2(0.68571424, 0.60444444)
+texture = ExtResource("1_k2qj2")
 
 [node name="BackButton" type="Button" parent="." unique_id=1485037038]
-offset_left = 448.0
-offset_top = 272.0
-offset_right = 512.0
-offset_bottom = 288.0
+offset_left = 880.0
+offset_top = 8.0
+offset_right = 944.0
+offset_bottom = 39.0
 text = "Back"
 script = ExtResource("1_67uo6")
+
+[node name="DigSpot" parent="." unique_id=1374773465 instance=ExtResource("3_k2qj2")]
+position = Vector2(712, 352)
+
+[node name="Audio" type="AudioStreamPlayer" parent="." unique_id=652478241]
+stream = ExtResource("4_tl7uc")
+volume_db = -8.0
+autoplay = true
