@@ -139,6 +139,16 @@ A virtual Raspberry Pi 4 environment is being considered for early testing. The 
 
 Deployment documentation will describe installation, startup configuration, maintenance access, application updates, and recovery from failures.
 
+## Current System Status
+
+As of Repo Checkpoint 2, the team has developed an initial Godot demonstration using placeholder images and content. This prototype serves as a foundation for further development and allows the team to test basic functionality before integrating the final artwork and educational content.
+
+The current demonstration is not a completed version of either interactive experience. Additional game logic, educational content, graphics, and kiosk functionality will be implemented and tested during the winter and spring terms.
+
+The prototype will continue to be expanded as the team develops both experiences and integrates them into the shared application.
+
+**Current Demo:** [Click to view](https://jmcelhone.itch.io/sandy-coast-demo)
+
 ## Crosscutting Concepts
 
 **Performance:** The application must run responsively on the Raspberry Pi 4. Rendering complexity, animation, memory use, and asset sizes should be controlled and tested on the target hardware.
