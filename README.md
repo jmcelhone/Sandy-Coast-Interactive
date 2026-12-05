@@ -16,6 +16,14 @@ Export templates are required for exporting executables: in Godot, go to **Edito
  
 - **Web:** use the **Remote Debug** menu in the editor toolbar to run in your browser. Or export with the Web preset to serve files over local web server.
 
+## Rollback Process
+If a new change causes errors or breaks existing functionality, the team can restore a previous working version of the Godot project using GitHub.
+
+1. Identify the last working commit in GitHub.
+2. Revert the changes that caused the issue or restore the previous working version.
+3. Open the restored project in Godot.
+4. Test the application to confirm that the issue is resolved.
+
 ## Documentation and Best Practices
  
 Godot:
