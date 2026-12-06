@@ -1,0 +1,130 @@
+[gd_scene format=3 uid="uid://5r3mmytnrerd"]
+
+[ext_resource type="Script" uid="uid://bvshx4cadmatt" path="res://scripts/UI/back_button.gd" id="1_67uo6"]
+[ext_resource type="Texture2D" uid="uid://cxgasdp88cd1a" path="res://assets/tide_animation/tide000.png" id="1_k2qj2"]
+[ext_resource type="Texture2D" uid="uid://bg1w15f5cffuq" path="res://assets/tide_animation/tide001.png" id="2_6dc4a"]
+[ext_resource type="Texture2D" uid="uid://ebud1rwwo7h" path="res://assets/tide_animation/tide002.png" id="3_00tsr"]
+[ext_resource type="PackedScene" uid="uid://k38i0e5xpfxs" path="res://scenes/habitat_scenes/dig_spot.tscn" id="3_k2qj2"]
+[ext_resource type="Texture2D" uid="uid://bdf80jxk3lxad" path="res://assets/tide_animation/tide003.png" id="4_efugl"]
+[ext_resource type="AudioStream" uid="uid://cs8svdotaqk1n" path="res://assets/habitat/beach - very close, waves & foam.wav" id="4_tl7uc"]
+[ext_resource type="Texture2D" uid="uid://c228wypfjmvaw" path="res://assets/tide_animation/tide004.png" id="5_8tq8q"]
+[ext_resource type="Texture2D" uid="uid://135ahgsniwkk" path="res://assets/tide_animation/tide005.png" id="6_l8v5h"]
+[ext_resource type="Texture2D" uid="uid://2ci07yebps5q" path="res://assets/tide_animation/tide006.png" id="7_b0pn3"]
+[ext_resource type="Texture2D" uid="uid://dv2fqsh0pjfwy" path="res://assets/tide_animation/tide007.png" id="8_p7v0o"]
+[ext_resource type="Texture2D" uid="uid://2wugtara17yd" path="res://assets/tide_animation/tide008.png" id="9_ahwr8"]
+[ext_resource type="Texture2D" uid="uid://ddn2ahppulds5" path="res://assets/frames/beachhopper_0.png" id="12_efugl"]
+[ext_resource type="PackedScene" uid="uid://oqnuafe4rpcf" path="res://scenes/habitat_scenes/info_window.tscn" id="13_00tsr"]
+[ext_resource type="Texture2D" uid="uid://bidyl2on0jj22" path="res://assets/habitat/aquarium_pale_beachhopper.jpg" id="13_8tq8q"]
+[ext_resource type="Texture2D" uid="uid://duusnqt332nbg" path="res://assets/frames/molecrab_0.png" id="14_l8v5h"]
+[ext_resource type="Texture2D" uid="uid://l00w3m2pehdl" path="res://assets/habitat/aqu_molecrab_close.jpg" id="15_b0pn3"]
+[ext_resource type="Script" uid="uid://corwsrxbq2mkv" path="res://scripts/habitat/animal_tracker.gd" id="18_p7v0o"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_u6spt"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_k2qj2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_6dc4a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_00tsr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_efugl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_8tq8q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_l8v5h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_b0pn3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_p7v0o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_ahwr8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_p7v0o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_b0pn3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_l8v5h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_8tq8q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_efugl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_00tsr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_6dc4a")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 3.0
+}]
+
+[node name="HabitatGame" type="Node2D" unique_id=287742971]
+
+[node name="Background" type="AnimatedSprite2D" parent="." unique_id=1489063281]
+position = Vector2(479.99997, 272)
+scale = Vector2(0.68571424, 0.60444444)
+sprite_frames = SubResource("SpriteFrames_u6spt")
+autoplay = "default"
+frame_progress = 0.7898371
+
+[node name="BackButton" type="Button" parent="." unique_id=1485037038]
+offset_left = 880.0
+offset_top = 8.0
+offset_right = 944.0
+offset_bottom = 39.0
+text = "Back"
+script = ExtResource("1_67uo6")
+
+[node name="RazorClamDigSpot" parent="." unique_id=1374773465 instance=ExtResource("3_k2qj2")]
+position = Vector2(696, 432)
+
+[node name="BeachHopperDigSpot" parent="." unique_id=123614488 instance=ExtResource("3_k2qj2")]
+position = Vector2(584, 288)
+animal_texture = ExtResource("12_efugl")
+animal_image = ExtResource("13_8tq8q")
+animal_name = "Beach Hopper"
+animal_blurb = "Amphipod crustaceans that live in the sand"
+animal_texture_scale = 0.1
+
+[node name="MoleCrabDigSpot" parent="." unique_id=2064554832 instance=ExtResource("3_k2qj2")]
+position = Vector2(832, 336)
+animal_texture = ExtResource("14_l8v5h")
+animal_image = ExtResource("15_b0pn3")
+animal_name = "Mole Crab"
+animal_blurb = "Back into the sand as each wave recedes. Filter-feeds with feathery antennae."
+animal_texture_scale = 0.1
+
+[node name="OceanSFX" type="AudioStreamPlayer" parent="." unique_id=652478241]
+stream = ExtResource("4_tl7uc")
+volume_db = -8.0
+autoplay = true
+
+[node name="InfoWindow" parent="." unique_id=825460711 groups=["info_window"] instance=ExtResource("13_00tsr")]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2139368091]
+
+[node name="AnimalTracker" type="Label" parent="." unique_id=441627230]
+offset_left = 7.0
+offset_right = 199.0
+offset_bottom = 40.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_shadow_color = Color(0.8, 0.8784314, 1, 1)
+text = "0/10 Animals Observed"
+script = ExtResource("18_p7v0o")

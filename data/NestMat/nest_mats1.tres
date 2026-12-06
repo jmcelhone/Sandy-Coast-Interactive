@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ConsequenceData" format=3 uid="uid://bxirsvxj4dnb"]
+
+[ext_resource type="Script" uid="uid://qtpqit55yagf" path="res://scripts/consequence_data.gd" id="1_78tap"]
+
+[resource]
+script = ExtResource("1_78tap")
+Consequence = "You chose Colorful Fast Food Bags"
+BodyText = "(Template text)"
+Go_On = "res://data/End/greatend.tres"
+End = true
+metadata/_custom_type_script = "uid://qtpqit55yagf"

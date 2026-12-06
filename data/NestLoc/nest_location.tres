@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DecisionData" format=3 uid="uid://c781jcpro3ob2"]
+
+[ext_resource type="Script" uid="uid://c2gr04u3higra" path="res://scripts/decision_data.gd" id="1_u14dq"]
+
+[resource]
+script = ExtResource("1_u14dq")
+question = "Choose Nesting Site"
+options = Array[String](["nest1", "nest2", "nest3", "nest4", "nest5"])
+paths = Array[String](["res://data/NestLoc/nestcon1.tres", "res://data/NestLoc/nestcon2.tres", "res://data/NestLoc/nestcon3.tres", "res://data/NestLoc/nestcon4.tres", "res://data/NestLoc/nestcon5.tres"])
+metadata/_custom_type_script = "uid://c2gr04u3higra"

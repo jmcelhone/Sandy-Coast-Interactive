@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DecisionData" format=3 uid="uid://b8glsrv2gfjur"]
+
+[ext_resource type="Script" uid="uid://c2gr04u3higra" path="res://scripts/decision_data.gd" id="1_676yy"]
+
+[resource]
+script = ExtResource("1_676yy")
+question = "Choose Food"
+options = Array[String](["rocks", "bull_kelp", "sea_lettuce", "fish", "french_fries", "mole crab", "brine fly", "snail", "worms", "beetle"])
+paths = Array[String](["res://data/Food/food1.tres", "res://data/Food/food2.tres", "res://data/Food/food3.tres", "res://data/Food/food4.tres", "res://data/Food/food5.tres", "res://data/Food/food6.tres", "res://data/Food/food7.tres", "res://data/Food/food8.tres", "res://data/Food/food9.tres", "res://data/Food/food10.tres"])
+metadata/_custom_type_script = "uid://c2gr04u3higra"

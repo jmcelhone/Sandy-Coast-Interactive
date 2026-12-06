@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DecisionData" format=3 uid="uid://dtxs2wdvg7cv6"]
+
+[ext_resource type="Script" uid="uid://c2gr04u3higra" path="res://scripts/decision_data.gd" id="1_usgtk"]
+
+[resource]
+script = ExtResource("1_usgtk")
+question = "Choose Nest Material"
+options = Array[String](["fast_food", "shiny_toy", "small bones", "pebbles", "shell_frag", "seaweed", "feather"])
+paths = Array[String](["res://data/NestMat/nest_mats1.tres", "res://data/NestMat/nest_mats2.tres", "res://data/NestMat/nest_mats3.tres", "res://data/NestMat/nest_mats4.tres", "res://data/NestMat/nest_mats5.tres", "res://data/NestMat/nest_mats6.tres", "res://data/NestMat/nest_mats7.tres"])
+metadata/_custom_type_script = "uid://c2gr04u3higra"
